@@ -1,0 +1,6 @@
+.pio/
+.env
+include/env_config.h
+.superpowers/
+tools/fixtures.jsonl
+__pycache__/
